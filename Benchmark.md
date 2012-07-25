@@ -6,7 +6,7 @@ In an adaptor start "BenchMark.js" benchmark:
 
 _`startSwarm("BenchMark.js","ctor",48000);`_
 
-In a SwarmClient: 
+Or in a SwarmClient (look in tests for complete examples): 
 
 _`client.startSwarm("BenchMark.js","ctor",48000);`_
 
