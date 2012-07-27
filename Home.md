@@ -2,7 +2,7 @@
 
 #Beginer
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
-* [Contact?](https://github.com/salboaie/SwarmESB/wiki/Contact)
+* [Questions?](https://github.com/salboaie/SwarmESB/wiki/Questions)
 
 # Basic features explained:
 * [Logger](https://github.com/salboaie/SwarmESB/wiki/Logger) 
