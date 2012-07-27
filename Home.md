@@ -6,6 +6,6 @@
 * [Load Balancer example](https://github.com/salboaie/SwarmESB/wiki/LoadBalancer) example
 * [Fail over ] (https://github.com/salboaie/SwarmESB/wiki/Failover) features
 * [Parallel calculus] (https://github.com/salboaie/SwarmESB/wiki/Parallel) 
-* [Automagically swarming code reloading] (https://github.com/salboaie/SwarmESB/wiki/CodeReloading) 
+* Automagically swarming [code reloading] (https://github.com/salboaie/SwarmESB/wiki/CodeReloading) 
 
 ***
