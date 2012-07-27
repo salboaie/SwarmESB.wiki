@@ -1,7 +1,10 @@
 ***
 
-# Content:
+#Beginer
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
+* Contact? (https://github.com/salboaie/SwarmESB/wiki/Contact)
+
+# Basic features explained:
 * [Logger](https://github.com/salboaie/SwarmESB/wiki/Logger) 
 * [Contexts](https://github.com/salboaie/SwarmESB/wiki/Contexts) 
 * [Launcher](https://github.com/salboaie/SwarmESB/wiki/Launcher) 
@@ -13,3 +16,4 @@
 #Other features
 * Automagically swarming [code reloading] (https://github.com/salboaie/SwarmESB/wiki/CodeReloading) 
 * [Node*](https://github.com/salboaie/SwarmESB/wiki/Logger), something wired
+
