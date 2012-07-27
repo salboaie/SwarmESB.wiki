@@ -1,8 +1,9 @@
 ***
 
-#Beginer
-* How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
+#Beginer zone
 * [FAQ](https://github.com/salboaie/SwarmESB/wiki/Questions)
+* How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
+
 
 # Basic features explained:
 * [Logger](https://github.com/salboaie/SwarmESB/wiki/Logger) 
@@ -16,4 +17,3 @@
 #Other features
 * Automagically swarming [code reloading] (https://github.com/salboaie/SwarmESB/wiki/CodeReloading) 
 * [Node*](https://github.com/salboaie/SwarmESB/wiki/Logger), something wired
-
