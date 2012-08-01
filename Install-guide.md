@@ -1,6 +1,3 @@
-
-## Installation
-
 1. Install Node.js
 2. Install and run a Redis server
 2. Get SwarmESB (with git) in a folder, ex : c:\work\SwarmESB
