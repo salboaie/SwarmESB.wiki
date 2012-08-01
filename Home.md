@@ -5,7 +5,8 @@
 
 ## Basic features explained:
 * [Logger functions](https://github.com/salboaie/SwarmESB/wiki/Logger) 
-* [Contexts](https://github.com/salboaie/SwarmESB/wiki/Contexts) 
+* [Context variables](https://github.com/salboaie/SwarmESB/wiki/Contexts) 
+* [Security Context](https://github.com/salboaie/SwarmESB/wiki/SecurityContext) 
 
 ## Adaptors explained:
 * [Launcher](https://github.com/salboaie/SwarmESB/wiki/Launcher) 
