@@ -1,10 +1,10 @@
-
 For security and logiing uses, 3 functions are available in all swarm phases and constructors:
-getCurrentSession => current sessionId
 
-getCurrentTenant   => current tenant name
+_getCurrentSession => current sessionId_
 
-getCurrentSwarm => current swarm name  
+_getCurrentTenant   => current tenant name_
+
+_getCurrentSwarm => current swarm name _ 
 
 In clientAdaptor only:
 findConnectedClientByUserId(userId) -> returns a SessionId when you have a name of a user. Useful to send swarm phases on a specific user client.
