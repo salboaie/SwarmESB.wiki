@@ -1,7 +1,7 @@
 ***
 #Beginer zone
-* [FAQ](https://github.com/salboaie/SwarmESB/wiki/Questions)
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
+* [FAQ](https://github.com/salboaie/SwarmESB/wiki/Questions)
 
 # Basic features explained:
 * [Logger functions](https://github.com/salboaie/SwarmESB/wiki/Logger) 
@@ -9,11 +9,14 @@
 
 # Adaptors explained:
 * [Launcher](https://github.com/salboaie/SwarmESB/wiki/Launcher) 
-* [Benchmark](https://github.com/salboaie/SwarmESB/wiki/Benchmark) discussions
-* [Load Balancer](https://github.com/salboaie/SwarmESB/wiki/LoadBalancer) example
+* [Load balancer](https://github.com/salboaie/SwarmESB/wiki/LoadBalancer) example
+* [Parallel calculus](https://github.com/salboaie/SwarmESB/wiki/Parallel) example
 * [High availability](https://github.com/salboaie/SwarmESB/wiki/Failover) features
-* [Parallel calculus](https://github.com/salboaie/SwarmESB/wiki/Parallel) 
 
-#Other features
+
+#Tests,examples
+* [Benchmark](https://github.com/salboaie/SwarmESB/wiki/Benchmark) discussions
+
+#Miscellaneous
 * Automagically swarming [code reloading] (https://github.com/salboaie/SwarmESB/wiki/CodeReloading) 
 * [Null*](https://github.com/salboaie/SwarmESB/wiki/Null) explained 
