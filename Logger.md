@@ -3,8 +3,8 @@ Even from client,you can launch "log.js" swarm and add more information in logge
 
 Using SwarmUtil, 3 functions global can be used in adaptors and swarms:
 
-_logInfo(message,details,[aspect])_
+_logInfo(message,details,[aspect])_     => log various information, aspect is a string to help filter
 
-_logDebug(message,details[aspect])_
+_logDebug(message,details[aspect])_     => log debug information
 
-_logErr = function(message,err)_
+_logErr(message,err)_                   => log errors
