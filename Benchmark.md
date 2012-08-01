@@ -6,7 +6,7 @@ In an adaptor start "BenchMark.js" benchmark:
 
 _`startSwarm("BenchMark.js","ctor",48000);`_
 
-Or in a SwarmClient (look in tests for complete examples): 
+Or in a SwarmClient (look in test/BenchmarkTest.js for code): 
 
 _`client.startSwarm("BenchMark.js","ctor",48000);`_
 
@@ -15,9 +15,9 @@ Parameters: 48000 is the number of phases that will be started in parallel in 3 
 
 ## Results will be like:
 
-_**"Benchmark results: 30000 phases per second! Time spent: 1.2 seconds.**_
+_**"Benchmark results: 31958 phases per second! Time spent: 1.502seconds.**_
 
-In above example, in 1.2 seconds, 48000 messages got executed.
+In above example, in 1.5 seconds, 48000 messages got executed.
 
 ## Conclusions:
  We noticed that having parallel execution in more nodes it is increasing the number of phases per second but Redis channels is obviously adding limits (posiible bottleneck). In future,if we will find Redis limits significant for our use cases or at community requests, we plan to replace Redis's pub/sub channels with faster, distributed message queues or even with  UDP communication)
