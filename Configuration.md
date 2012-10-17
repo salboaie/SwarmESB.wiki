@@ -1,3 +1,5 @@
+Example: https://github.com/salboaie/SwarmESB/blob/master/etc/config
+
 All adapters when thy are booting, are loading a config file $SWARM_PATH/etc/config 
 Without this file, nothing will work properly, so be careful when editing.
 
@@ -10,4 +12,3 @@ Check [Core](https://github.com/salboaie/SwarmESB/wiki/Core) page or [Adapters](
 Global settings:
 
 logsPath: is a path relative to $SWARM_PATH/ where the error logs will be stored.
-
