@@ -4,7 +4,7 @@
 * [Swarming for Dummies](http://salboaie.github.com/sfd.html)
 * [Configuration](https://github.com/salboaie/SwarmESB/wiki/Configuration) explained
 
-## Concepts :
+## Concepts 
 * [Nodes](https://github.com/salboaie/SwarmESB/wiki/Nodes) 
 * [Descriptions](https://github.com/salboaie/SwarmESB/wiki/Descriptions) 
 * [Vars](https://github.com/salboaie/SwarmESB/wiki/Vars) 
@@ -12,7 +12,7 @@
 * [Primitives](https://github.com/salboaie/SwarmESB/wiki/Primitives) 
 * [Meta](https://github.com/salboaie/SwarmESB/wiki/Meta) 
 
-## Basic features explained:
+## Basic features explained
 * [Sessions](https://github.com/salboaie/SwarmESB/wiki/Sessions) 
 * [Multi-Tenancy](https://github.com/salboaie/SwarmESB/wiki/MultiTenancy) 
 * [Logging](https://github.com/salboaie/SwarmESB/wiki/Logger) 
