@@ -1,0 +1,5 @@
+
+* tenantId
+
+* coreId
+
