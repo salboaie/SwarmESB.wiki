@@ -3,6 +3,6 @@ All swarm clients, adapters for existing applications, service providers,etc are
 We have 2 types of nodes:
 * [Adapters](https://github.com/salboaie/SwarmESB/wiki/Adapters): server side nodes that provide some services (API) or provide some API for an existing application or system (ERP, CRM, etc)
 * [Clients](https://github.com/salboaie/SwarmESB/wiki/Adapters) : clients connected to SwarmESB (using sockets usually). 
-We have now 2 possible clients: FlexClients (see https://github.com/salboaie/FlexSwarm) and Java Script (node.js) client (see test cases). We are working to introduce support for web sockets too.
+We have now 2 possible clients: Action Script (Flex) Clients (see https://github.com/salboaie/FlexSwarm) and Java Script (node.js) clients (see our test cases). We are working to introduce support for web sockets too.
 
 
