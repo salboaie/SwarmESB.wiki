@@ -17,7 +17,7 @@
 * [Sessions](https://github.com/salboaie/SwarmESB/wiki/Sessions) 
 * [Multi-Tenancy](https://github.com/salboaie/SwarmESB/wiki/MultiTenancy) 
 * [Logging](https://github.com/salboaie/SwarmESB/wiki/Logger) 
-* [High Availability](https://github.com/salboaie/SwarmESB/wiki/HighAvailability) 
+* [High Availability](https://github.com/salboaie/SwarmESB/wiki/High-Availability) 
 * [Load balancing](https://github.com/salboaie/SwarmESB/wiki/Load-Balancer-example) 
 * [Parallel calculus](https://github.com/salboaie/SwarmESB/wiki/Parallel-calculus) 
 * [Context variables](https://github.com/salboaie/SwarmESB/wiki/Contexts) 
