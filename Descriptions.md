@@ -6,7 +6,7 @@ A swarming description is a file written in Java Script as an object declaration
 
 If we look in https://github.com/salboaie/SwarmESB/blob/master/swarms/LaunchingTest.js example we can see:
 
-* meta: noMeta,debug variables
+* meta: "noMeta" and "debug" variables
 * ctors: start,clientCtor
-* vars:  message initialisation
+* vars:  "message" variable initialisation to "Hello World"
 * phases: begin, endTest, concatPhase, onClient
