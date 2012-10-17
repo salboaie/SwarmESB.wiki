@@ -5,7 +5,7 @@
 * [Client Adapter](https://github.com/salboaie/SwarmESB/wiki/Client-Adapter) 
 
 ## Services and examples
-* [Load balancer](https://github.com/salboaie/SwarmESB/wiki/LoadBalancer) example
+* [Load balancer](https://github.com/salboaie/SwarmESB/wiki/Load-Balancer-example) example
 * [Chat Services](https://github.com/salboaie/SwarmESB/wiki/ChatServices) example
 * [Parallel calculus](https://github.com/salboaie/SwarmESB/wiki/Parallel) example
 * [Shared Adapter](https://github.com/salboaie/SwarmESB/wiki/SharedAdapter) example
