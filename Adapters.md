@@ -7,5 +7,4 @@
 ## Services and examples
 * [Load balancer](https://github.com/salboaie/SwarmESB/wiki/Load-Balancer-example) example
 * [Chat Services](https://github.com/salboaie/SwarmESB/wiki/Chat-Services) example
-* [Parallel calculus](https://github.com/salboaie/SwarmESB/wiki/Parallel-calculus) example
 * [Shared Adapter](https://github.com/salboaie/SwarmESB/wiki/Shared-Adapter) example
