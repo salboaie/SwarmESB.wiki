@@ -2,6 +2,7 @@
 ## Beginer zone
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
 * [Swarming for Dummies](http://salboaie.github.com/sfd.html)
+* [Configuration](http://salboaie.github.com/Configuration) explained
 
 ## Concepts :
 * [Nodes](https://github.com/salboaie/SwarmESB/wiki/Nodes) 
