@@ -8,8 +8,13 @@ Special functions that you can use:
 * ...
 
 ## in adapters (in APIs and phases too, but not with "this" because these are global functions)
-* startSwarm()
-* startRemoteSwarm()
+* startSwarm(< swarm name >, < ctor> , ...args)
+* startRemoteSwarm(<remote node>, <session id>,  < swarm name >, < ctor> , ...args)
 * getCurrentSession()
 * getCurrentTenant()
 
+
+## in clients (examples in tests)
+* createClient(ClientAdapterHost, ClientAdapterPort, user, securityToken, tenant)
+* startSwarm(< swarm name >, < ctor> , ...args)
+* startRemoteSwarm(<remote node>, < swarm name >, < ctor> , ...args)
