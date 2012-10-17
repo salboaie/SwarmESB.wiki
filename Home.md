@@ -2,6 +2,16 @@
 ## Beginer zone
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
 * [FAQ](https://github.com/salboaie/SwarmESB/wiki/Questions)
+* [Swarming for Dummies](http://salboaie.github.com/sfd.html)
+
+## Concepts :
+* [Nodes](https://github.com/salboaie/SwarmESB/wiki/Nodes) 
+* [Adapters](https://github.com/salboaie/SwarmESB/wiki/Adapters) 
+* [Descriptions](https://github.com/salboaie/SwarmESB/wiki/Descriptions) 
+* [Vars](https://github.com/salboaie/SwarmESB/wiki/Vars) 
+* [Phases](https://github.com/salboaie/SwarmESB/wiki/Phases) 
+* [Primitives](https://github.com/salboaie/SwarmESB/wiki/Primitives) 
+* [Meta](https://github.com/salboaie/SwarmESB/wiki/Meta) 
 
 ## Basic features explained:
 * [Logger functions](https://github.com/salboaie/SwarmESB/wiki/Logger) 
