@@ -1,6 +1,6 @@
 Special functions that you can use:
 
-## in swarm code as members of the current swarm (with this. )
+## In swarming code as members of the current swarm (with this. )
 * swarm( < phase name >)
 * swarm(< phase name >, < adapter name > )
 * getSwarmName()
