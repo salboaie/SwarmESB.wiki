@@ -1,8 +1,11 @@
 Special functions that you can use:
 
-## In swarming code as members of the current swarm (with this. )
-* swarm( < phase name >)
-* swarm(< phase name >, < adapter name > )
+## In swarming code as members of the current swarm (with "this." )
+* swarm( < phase name >)  :swarm in another phase
+* swarm(< phase name >, < adapter name > )  : specify aloso a node name
+* honey()  : swarm home (in client or in the current request)
+* honey(<phase name>) : specify also  phase
+
 * getSwarmName()
 * safeSwarm(phaseName, nodeHint,timeOut,retryTimes) // not ready for use, experimental
 * ...
@@ -18,3 +21,6 @@ Special functions that you can use:
 * createClient(ClientAdapterHost, ClientAdapterPort, user, securityToken, tenant)
 * startSwarm(< swarm name >, < ctor> , ...args)
 * startRemoteSwarm(<remote node>, < swarm name >, < ctor> , ...args)
+* wsStartSwarm
+
+
