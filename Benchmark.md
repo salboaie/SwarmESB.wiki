@@ -1,4 +1,4 @@
-Take 5 minutes to study the source code for the swarm for benchmarking [here](https://github.com/salboaie/SwarmESB/blob/master/swarms/BenchMark.js)
+Take 5 minutes to study the source code for the swarm for benchmarking [here](https://github.com/salboaie/SwarmESB/blob/master/testSwarms/BenchMark.js)
 
 ## How to start benchmark: 
 
