@@ -13,6 +13,10 @@
 * [Meta](https://github.com/salboaie/SwarmESB/wiki/Meta) 
 * [Primitives](https://github.com/salboaie/SwarmESB/wiki/Primitives) 
 
+##Main primitives
+* [swarm](https://github.com/salboaie/SwarmESB/wiki/swarm)
+* [honey](https://github.com/salboaie/SwarmESB/wiki/honey)
+
 ## Basic features explained
 * [Sessions](https://github.com/salboaie/SwarmESB/wiki/Sessions) 
 * [Multi-Tenancy](https://github.com/salboaie/SwarmESB/wiki/MultiTenancy) 
