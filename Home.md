@@ -6,6 +6,7 @@
 
 ## Concepts 
 * [Nodes](https://github.com/salboaie/SwarmESB/wiki/Nodes) 
+* [Groups](https://github.com/salboaie/SwarmESB/wiki/Groups) 
 * [Descriptions](https://github.com/salboaie/SwarmESB/wiki/Descriptions) 
 * [Vars](https://github.com/salboaie/SwarmESB/wiki/Vars) 
 * [Ctors](https://github.com/salboaie/SwarmESB/wiki/Ctors) 
