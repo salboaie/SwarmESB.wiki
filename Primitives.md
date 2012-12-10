@@ -1,12 +1,13 @@
 Special functions that you can use:
 
 ## In swarming code as members of the current swarm (with "this." )
-* swarm( < phase name >)  :swarm in another phase
-* swarm(< phase name >, < adapter name > )  : specify also a node name
+* swarm( < phase name >) : swarm in another phase
+* swarm(< phase name >, < adapter|group name > )  : specify also a node or group name
 Link: [swarm](https://github.com/salboaie/SwarmESB/wiki/swarm)
-* honey()  : swarm home (in client or in the current request)
-* honey(<phase name>) : specify also  phase
-Link: [honey](https://github.com/salboaie/SwarmESB/wiki/honey)
+
+* home()  : send current swarm to the home node (the node that started current swarm)
+* home(<phase name>) : specify also phase
+Link: [home](https://github.com/salboaie/SwarmESB/wiki/honey)
 
 * getSwarmName()
 * safeSwarm(phaseName, nodeHint,timeOut,retryTimes) // not ready for use, experimental
