@@ -1,5 +1,5 @@
 ***
-## Beginer zone
+## Beginner zone
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
 * [Swarming for Dummies](http://salboaie.github.com/sfd.html)
 * [Configuration](https://github.com/salboaie/SwarmESB/wiki/Configuration) explained
