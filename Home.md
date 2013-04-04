@@ -3,6 +3,7 @@
 * How to [Install](https://github.com/salboaie/SwarmESB/wiki/Install-guide)
 * [Swarming for Dummies](http://salboaie.github.com/sfd.html)
 * [Configuration](https://github.com/salboaie/SwarmESB/wiki/Configuration) explained
+* [Releases](https://github.com/salboaie/SwarmESB/wiki/Releases) explained
 
 ## Concepts 
 * [Nodes](https://github.com/salboaie/SwarmESB/wiki/Nodes) 
