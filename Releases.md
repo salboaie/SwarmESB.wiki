@@ -1,8 +1,7 @@
-Versions:
- Release 0.5:  1 August 2012
+Release 0.5:  1 August 2012
   * proof of concept for swarm communication 
 
- Release 1.0:  1 November 2012
+Release 1.0:  1 November 2012
   * multi-tenancy
   * sessions, security
 
