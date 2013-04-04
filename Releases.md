@@ -1,6 +1,8 @@
 Versions:
- Release 1.0:  1 November 2012
+ Release 0.5:  1 August 2012
   * proof of concept for swarm communication 
+
+ Release 1.0:  1 November 2012
   * multi-tenancy
   * sessions, security
 
@@ -20,9 +22,7 @@ Branches:
 
 Dependencies & Part of the project:
 https://github.com/salboaie/SwarmUtil
-https://github.com/salboaie/shape
+https://github.com/salboaie/SwarmShape
 https://github.com/salboaie/FlexSwarm
-
-
-
+https://github.com/salboaie/SwarmWebSocket
 
