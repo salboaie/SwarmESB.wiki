@@ -19,6 +19,6 @@
         
 9. Create new swarms and adapters. Add in configurations. Do your own projects with swarms.
         
-10.It works. Got the idea. Great! Send me an email with your opinions, improvements ideas, dislikes, etc.
+10. It works. Got the idea. Great! Send me an email with your opinions, improvements ideas, dislikes, etc.
 
-11. [OPTIONAL] move node_modules outside SWARM_PATH folder and set NODE_PATH variable to its place
+11 [OPTIONAL] move node_modules outside SWARM_PATH folder and set NODE_PATH variable to its place
