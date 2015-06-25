@@ -12,9 +12,9 @@ npm install
         The value of the environment variable SWARM_NODE_TYPE  will choose the active configuration.
 8. Run SwarmESB from luncher
 
-      node adaptors/Launcher.js   
-      //starting multiple adapters based on etc/config configuration
+      node adaptors/demoLaunch.js   
+      //demoLaunch will be starting multiple adapters based on etc/config configuration
         
-9. Create new swarms and adapters. Do your own projects with swarms.
+9. Create new swarms and adapters. Add in configurations. Do your own projects with swarms.
         
 10.It works. Got the idea. Great! Send me an email with your opinions, improvements ideas, dislikes, etc.
