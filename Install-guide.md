@@ -11,8 +11,9 @@ npm install
         Hint: you can have multiple configurations in etc folder. 
         The value of the environment variable SWARM_NODE_TYPE  will choose the active configuration.
 8. Run SwarmESB from luncher
-        node adaptors/Launcher.js   
-        //starting multiple adapters based on etc/config configuration
+
+      node adaptors/Launcher.js   
+      //starting multiple adapters based on etc/config configuration
         
 9. Create new swarms and adapters. Do your own projects with swarms.
         
