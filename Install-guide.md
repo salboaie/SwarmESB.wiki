@@ -7,11 +7,14 @@ npm install
 
 5. Set environment variable SWARM_PATH  to your SwarmESB installation (ex. c:\work\SwarmESB)
 7. Check and modify your configuration (%SWARM_PATH%\etc\config)
-        Warning: modify coreId in config, otherwise you can't reuse the redis server for multiple ESBs        
+
+        Hint: you can have multiple configurations in etc folder. The value of the environment variable SWARM_NODE_TYPE  will choose the active configuration.
+
 8. Check the code for swarms, adaptors and tests.
-9. Run SwarmESB:
-        node adaptors/Launcher.js   //starting multiple adapters based on etc/config configuration
+9. Run SwarmESB from luncher
+        node adaptors/Launcher.js   
+        //starting multiple adapters based on etc/config configuration
         
-10. Create new swarms and adaptors. Play with it.
+10. Create new swarms and adapters. Do your own projects with swarms.
         
 11.It works. Got the idea. Great! Send me an email with your opinions, improvements ideas, dislikes, etc.
