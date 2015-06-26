@@ -4,4 +4,4 @@ The function that does the forking of the swarm (broadcast)  returns the number 
 
 Every swarm that arrives in DemoBroadcast decrements the number of available nodes (the counter returned by the broadcast function and sent towards DemoBroadcast in initCounter phase); if the number is 0 you got yourself a fully up and running system... you can start doing cool stuff with it. The number will not be 0 only if one of the swarm groups has no valid node up and running.
 
-It is important to take a look at the DemoBroadcast node ([source code](https://github.com/salboaie/SwarmESB/blob/master/adapters/DemoBroadcast.js)) where tree functions are exposed and made available for swarms use.
+It is important to take a look at the DemoBroadcast node ([source code](https://github.com/salboaie/SwarmESB/blob/master/adapters/demoBroadcast.js)) where three functions are exposed and made available for swarms use.
